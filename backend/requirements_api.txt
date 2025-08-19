@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+pinecone
+langchain
+langchain-google-genai
+langchain-pinecone
+langchain-core
+google-generativeai
+pydantic
+requests
